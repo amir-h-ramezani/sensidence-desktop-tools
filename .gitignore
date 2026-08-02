@@ -1,0 +1,55 @@
+# Never commit production source
+analysis.py
+GeoBlast.py
+Sensidence Converter.py
+Converter.py
+src/
+src_private/
+proprietary_core/
+
+# Never commit binaries into Git history
+*.exe
+*.msi
+*.dll
+*.pyd
+*.zip
+*.7z
+*.rar
+
+# PyInstaller and build output
+build/
+dist/
+*.spec
+GeoBlast/
+SensidenceConverter/
+
+# Real recordings and exports
+*.bin
+*.npz
+*.csv
+*.txt
+*_chunks/
+*_events/
+customer_data/
+private_data/
+exports/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+config.private.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
